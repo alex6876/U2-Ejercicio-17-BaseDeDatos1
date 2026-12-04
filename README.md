@@ -184,3 +184,6 @@ El sistema modela una estructura de datos relacional para la gestión asistencia
 
 
 * Un tipo/código de vacuna se aplica en múltiples ocasiones a distintos pacientes, pero cada evento de aplicación corresponde a una vacuna específica.
+
+
+<img width="960" height="1280" alt="17" src="https://github.com/user-attachments/assets/4371b723-e848-4992-a285-68d8d1b903dc" />
